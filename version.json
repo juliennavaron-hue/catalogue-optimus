@@ -1,6 +1,6 @@
 {
- "version": "2027.90",
- "date": "12/12/2026 à 15:41",
+ "version": "2027.91",
+ "date": "15/12/2026 à 11:00",
  "url": "https://github.com/juliennavaron-hue/catalogue-optimus/releases/latest/download/Catalogue-Optimus.html",
- "message": "Nouvelle version 2027.90 : le bouton « Envoyer à la carte » est placé à côté de « Enregistrer le projet » et mieux mis en évidence (aucun changement de prix ni de produit)."
+ "message": "Nouvelle version 2027.91 : dans l’envoi par e-mail, le chef de secteur et le KAM du revendeur sont mis en copie (selon le code postal de son adresse), avec une case pour désactiver cette copie (aucun changement de prix ni de produit)."
 }
